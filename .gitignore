@@ -1,0 +1,87 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Distribution / Portable
+portable/*.exe
+portable/*.zip
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Configuración personal (mantener solo el ejemplo)
+config_backup_*.json
+
+# Logs
+*.log
+logs/
+
+# Temporal
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Arduino
+*.hex
+*.elf
+
+# CircuitPython / MicroPython
+.fseventsd/
+.metadata_never_index
+.Trashes
+
+# Compiled
+*.o
+*.obj
+
+# Específicos del proyecto
+INSTALADOR_CREADO.txt
+RESUMEN_IMPLEMENTACION.txt
+
+# Mantener carpetas vacías pero ignorar contenido temporal
+pc_app/.gitkeep

@@ -1,0 +1,18 @@
+ENCODER CONTROLLER - VERSIÓN PORTABLE
+=====================================
+
+INSTRUCCIONES DE USO:
+
+1. Conecta tu Arduino Nano al puerto USB
+2. Abre Arduino IDE y carga el firmware "arduino controller.ino"
+3. Ejecuta "EncoderController-Portable.exe"
+4. Selecciona el puerto COM y conecta
+
+REQUISITOS:
+- Windows 7 o superior
+- Puerto USB disponible
+- Arduino Nano con el firmware cargado
+
+NO REQUIERE INSTALACIÓN - Puedes copiar esta carpeta a cualquier PC
+
+Para más información, consulta los archivos .md incluidos

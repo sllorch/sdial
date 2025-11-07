@@ -1,0 +1,142 @@
+{
+  "version": "2.1",
+  "tool_sets": {
+    "0": {
+      "letter": "A",
+      "color": "#ff6b00",
+      "name": "COLOR PICKER",
+      "properties": [
+        {
+          "name": "HUE",
+          "icon": "🎨",
+          "action": "modify_hue",
+          "increment": 10
+        },
+        {
+          "name": "SATURACIÓN",
+          "icon": "🌈",
+          "action": "modify_saturation",
+          "increment": 5
+        },
+        {
+          "name": "LUMINOSIDAD",
+          "icon": "💡",
+          "action": "modify_brightness",
+          "increment": 5
+        }
+      ]
+    },
+    "1": {
+      "letter": "B",
+      "color": "#175fb5",
+      "name": "PROPIEDADES PINCEL",
+      "properties": [
+        {
+          "name": "TAMAÑO",
+          "icon": "🔧",
+          "action": "modify_brush_size",
+          "increment": 1
+        },
+        {
+          "name": "OPACIDAD",
+          "icon": "👻",
+          "action": "modify_brush_opacity",
+          "increment": 10
+        },
+        {
+          "name": "FLUJO",
+          "icon": "🌊",
+          "action": "modify_brush_flow",
+          "increment": 10
+        }
+      ]
+    },
+    "2": {
+      "letter": "C",
+      "color": "#6666ff",
+      "name": "ZOOM CONTROL",
+      "properties": [
+        {
+          "name": "ZOOM IN/OUT",
+          "icon": "🔍",
+          "action": "modify_zoom",
+          "increment": 5
+        }
+      ],
+      "btn0_short": "zoom_100_percent",
+      "btn0_long": "zoom_fit_screen"
+    },
+    "3": {
+      "letter": "D",
+      "color": "#ff6699",
+      "name": "DISPONIBLE",
+      "properties": [
+        {
+          "name": "FUNCIÓN 1",
+          "icon": "⚙️",
+          "action": null,
+          "increment": 1
+        },
+        {
+          "name": "FUNCIÓN 2",
+          "icon": "⚙️",
+          "action": null,
+          "increment": 1
+        },
+        {
+          "name": "FUNCIÓN 3",
+          "icon": "⚙️",
+          "action": null,
+          "increment": 1
+        }
+      ]
+    }
+  },
+  "available_actions": {
+    "color": {
+      "modify_hue": "Modificar Matiz (0-360°)",
+      "modify_saturation": "Modificar Saturación (0-100%)",
+      "modify_brightness": "Modificar Luminosidad (0-100%)"
+    },
+    "brush": {
+      "modify_brush_size": "Tamaño de Pincel ([ ])",
+      "modify_brush_opacity": "Opacidad de Pincel (0-9)",
+      "modify_brush_flow": "Flujo de Pincel (Shift+0-9)",
+      "modify_brush_hardness": "Dureza de Pincel ({ })"
+    },
+    "tools": {
+      "activate_brush_tool": "Activar Herramienta Pincel (B)",
+      "activate_eraser_tool": "Activar Herramienta Borrador (E)"
+    },
+    "zoom": {
+      "modify_zoom": "Zoom In/Out (Ctrl +/-)",
+      "zoom_100_percent": "Zoom 100% (Ctrl+1)",
+      "zoom_fit_screen": "Ajustar a Pantalla (Ctrl+0)"
+    },
+    "layer": {
+      "modify_color_opacity": "Opacidad de Capa (0-100%)"
+    }
+  },
+  "icons": [
+    "🎨",
+    "🌈",
+    "💡",
+    "🔧",
+    "👻",
+    "🌊",
+    "🔍",
+    "⚙️",
+    "🖌️",
+    "🧹",
+    "📐",
+    "📏",
+    "🎯",
+    "⭐",
+    "🔥",
+    "💧",
+    "🌟",
+    "✨",
+    "🎪",
+    "🎭"
+  ]
+}
